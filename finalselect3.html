@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Activity</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f0f0f0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            width: 60%;
+            height: 80%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .top-button {
+            width: 100%;
+            height: 10%;
+            background: #FF5C00;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        .top-button:hover {
+            background: #1f3a93;
+        }
+
+        table {
+            width: 100%;
+            height: 70%;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        td, th {
+            border: 2px solid #2c3e50;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #008000;
+        }
+
+        td {
+            background-color: #ecf0f1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <button class="top-button" onclick="window.open('https://www.chatgpt.com','_blank')">Don't click me.</button>
+
+        <table>
+            <tr>
+                <th colspan="3">Header 1</th>
+                <th>Header 2</th>
+            </tr>
+
+            <tr>
+                <td rowspan="3">Merged Row 1</td>
+                <td>Row 1, Cell 2</td>
+                <td>Row 1, Cell 3</td>
+                <td rowspan="2">Merged Column 1</td>
+            </tr>
+
+            <tr>
+                <td>Row 2, Cell 2</td>
+                <td>Row 2, Cell 3</td>
+            </tr>
+
+            <tr>
+                <td colspan="2">Row 3, Cell 2–3</td>
+                <td>Row 3, Cell 4</td>
+            </tr>
+        </table>
+
+    </div>
+
+</body>
+</html>
